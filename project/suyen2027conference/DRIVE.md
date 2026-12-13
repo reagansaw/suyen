@@ -23,3 +23,8 @@ Final Video:
 | `remotion/node_modules/` | 不用拉，`cd remotion && npm install` |
 
 留在 GitHub 的只有声音：`bgm/`、`remotion/public/audio/`（BGM）、`remotion/public/sfx22/`（音效）。
+
+## 横版原片 C0001–C0048（2026-12-13 Reagan 给）
+
+- 总资料夹：https://drive.google.com/drive/folders/1M98jAHjhlKz7rUmuBz-9AHRab48fW5BG （里面有 Marketing Video、Content CTA、OTO、RAW、Top/Bottom Banner.png、Suyen广告INTRO CTA.mp4）
+- 原片 C0001–C0048 在：RAW → Marketing Video https://drive.google.com/drive/folders/1pUHhd0pw7blam3ZdlfpUwRjyoZ1ZAOe-

@@ -26,5 +26,13 @@
 ## 落地页 / landing page
 做 Suyen 的落地页、lead magnet 领取页、webinar 报名页、opt-in / thank you 页时，先读 `skills/suyen-landing/SKILL.md`（照 Canva 文案模板 + suyen2027.aigoal.ai 排版，有 lead-magnet 和 webinar 两个 category）。
 
+## 剧情广告（戏剧开头 → content → CTA）
+做 Suyen 的**剧情广告 / 短剧 hook / 前段剧**时，先读 skill `suyen-drama-ad`（`.claude/skills/suyen-drama-ad/SKILL.md`）。东西都在 `剧情/前段剧/`：
+- 戏剧只要前 15–30 秒，一集一个情绪、有反转、不要空白；头 3 秒要有台词钩子 + 画面钩子 + 动作钩子
+- 每一集都落在「钱留不住」（upsell 是财运），戏剧里不出现大会和老师
+- content 先找横版原片，没有才写稿生成（老师补录，或 AI 生成要老师点头）
+- CTA 用原片 [报名 CTA] (C0048)，不用烧了字幕的那支
+- studio 只搭画布；Reagan 讲「跑《XX》」才跑那一支
+
 ## WhatsApp 讯息
 写 Suyen 的 WhatsApp 讯息、活动 / webinar 前的预热讯息、提醒讯息时，先读 `skills/suyen-whatsapp/SKILL.md`（7 条预热公式；老师故事和学员案例只用真的，没有就留【待补】）。
